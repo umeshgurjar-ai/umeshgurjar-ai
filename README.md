@@ -20,11 +20,25 @@ I build LLM apps that answer real questions in **Hindi and English**: RAG chatbo
 
 **Also built (no-code / low-code):** customer-support agent in Botpress · business automations in n8n and Zapier
 
+## 💼 Experience
+
+- **AI & Content Specialist (Freelance)** · UP Bricks, MyShopifyExpert · *Apr 2025 – Present*
+  Built a customer support voice agent for the UP Bricks website; used ChatGPT and Claude to create and review website content and SEO copy for client businesses.
+- **SEO Intern** · Sherlock Live.com · *Mar 2026 – Aug 2026*
+- **SEO Intern** · Baagul.in · *Oct 2025 – Feb 2026*
+
 ## 🛠 Tech Stack
 
 - **LLM & RAG:** Gemini API · Prompt Engineering · Embeddings · ChromaDB · Sentence-Transformers · LangChain
 - **Backend & Tools:** Python · FastAPI · Streamlit · Docker · pytest · Git · SQL · pandas
 - **AI Agents & Automation:** ElevenLabs Agents · Botpress · n8n · Zapier · ChatGPT · Claude
+
+## 🎓 Certification & Education
+
+- **Generative AI Engineer** · Webveda · 2025
+- **Diploma in Civil Engineering** · Chandauli Polytechnic, Uttar Pradesh
+
+**Languages:** Hindi (native) · English
 
 ## 🔭 Working On Next
 
