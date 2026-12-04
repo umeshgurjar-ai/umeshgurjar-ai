@@ -2,7 +2,7 @@
 
 ### AI Specialist · AI Engineer · Generative AI Engineer
 
-I build LLM apps that answer real questions in **Hindi and English**: RAG chatbots, simple AI agents and APIs. I also help teams use AI tools in everyday work. Freelance AI & content work since April 2025; now building with Python, Gemini, ChromaDB and FastAPI.
+I build LLM apps that answer real questions in **Hindi and English**: RAG chatbots, voice agents, simple AI agents and APIs. I also help teams use AI tools in everyday work. Freelance AI & content work since April 2025; now building with Python, Gemini, ChromaDB and FastAPI.
 
 - 💼 Open to full-time **AI Specialist / AI Engineer / GenAI Engineer** roles (remote or on-site)
 - 📍 Sonbhadra, Uttar Pradesh, India
@@ -12,18 +12,19 @@ I build LLM apps that answer real questions in **Hindi and English**: RAG chatbo
 | Project | What it does | Tech |
 |---|---|---|
 | [Company Policy RAG Chatbot](https://github.com/umeshgurjar-ai/rag-chatbot-) · [**Live demo**](https://rag-chatbot-gcc8r4o8uzmtqjn2qeqrup.streamlit.app) | Hindi chatbot that answers employee questions only from a policy document and says "मुझे नहीं पता" when the answer is not there | Python, Gemini API, ChromaDB, Streamlit |
+| AI Voice Agent · [**Talk to it live**](https://elevenlabs.io/app/talk-to?agent_id=agent_5401kznt5svpfhjrvgfssj4h76mr&branch_id=agtbrch_7101kznt5w0wfzyrdvxk26nccmkt) | Conversational agent you can call by voice or chat with in the browser | ElevenLabs Agents |
 | [Coaching-Class FAQ Bot](https://github.com/umeshgurjar-ai/capstone-faq-bot) | RAG bot with a distance threshold, retries and a fallback answer; retrieval measured on paraphrased Hindi questions (hit-rate@3: 6/6) | Python, Gemini API, ChromaDB, Streamlit, pytest |
 | [Tool-Calling Agent](https://github.com/umeshgurjar-ai/agent-practice) | Rule-based Hindi agent that picks a tool, returns a structured tool call and handles missing inputs and unknown requests safely | Python |
 | [LangChain Building Blocks](https://github.com/umeshgurjar-ai/langchain-practice) | Document chunking with RecursiveCharacterTextSplitter and a grounded RAG prompt with ChatPromptTemplate | LangChain, Python |
 | [FastAPI App in Docker](https://github.com/umeshgurjar-ai/docker-practice) | FastAPI endpoints in a slim Docker image with cached dependency layers and a .dockerignore that keeps secrets out | FastAPI, Docker |
 
-**Also built (no-code / low-code):** customer-support agent in Botpress · voice agent in ElevenLabs · business automations in n8n and Zapier
+**Also built (no-code / low-code):** customer-support agent in Botpress · business automations in n8n and Zapier
 
 ## 🛠 Tech Stack
 
 - **LLM & RAG:** Gemini API · Prompt Engineering · Embeddings · ChromaDB · Sentence-Transformers · LangChain
 - **Backend & Tools:** Python · FastAPI · Streamlit · Docker · pytest · Git · SQL · pandas
-- **AI Automation:** n8n · Zapier · Botpress · ElevenLabs · ChatGPT · Claude
+- **AI Agents & Automation:** ElevenLabs Agents · Botpress · n8n · Zapier · ChatGPT · Claude
 
 ## 🔭 Working On Next
 
