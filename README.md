@@ -13,9 +13,9 @@ I build LLM apps that answer real questions in **Hindi and English**: RAG chatbo
 |---|---|---|
 | [Company Policy RAG Chatbot](https://github.com/umeshgurjar-ai/rag-chatbot-) · [**Live demo**](https://rag-chatbot-gcc8r4o8uzmtqjn2qeqrup.streamlit.app) | Hindi chatbot that answers employee questions only from a policy document and says "मुझे नहीं पता" when the answer is not there | Python, Gemini API, ChromaDB, Streamlit |
 | [Coaching-Class FAQ Bot](https://github.com/umeshgurjar-ai/capstone-faq-bot) | RAG bot with a distance threshold, retries and a fallback answer; retrieval measured on paraphrased Hindi questions (hit-rate@3: 6/6) | Python, Gemini API, ChromaDB, Streamlit, pytest |
-| [Tool-Calling Agent](https://github.com/umeshgurjar-ai/agent-practice) | Agent that chooses a tool and returns the call as JSON, with safe handling of unknown tools and missing inputs | Python, JSON |
-| [FastAPI Service](https://github.com/umeshgurjar-ai/fastapi-practice) + [Docker](https://github.com/umeshgurjar-ai/docker-practice) | GET/POST endpoints with Pydantic validation and TestClient tests, packaged in a Docker image | FastAPI, Pydantic, Docker |
-| [Sales Analysis](https://github.com/umeshgurjar-ai/sales-analysis) | Cleaning and analysing 500 sales orders | SQL, pandas, Excel |
+| [Tool-Calling Agent](https://github.com/umeshgurjar-ai/agent-practice) | Rule-based Hindi agent that picks a tool, returns a structured tool call and handles missing inputs and unknown requests safely | Python |
+| [LangChain Building Blocks](https://github.com/umeshgurjar-ai/langchain-practice) | Document chunking with RecursiveCharacterTextSplitter and a grounded RAG prompt with ChatPromptTemplate | LangChain, Python |
+| [FastAPI App in Docker](https://github.com/umeshgurjar-ai/docker-practice) | FastAPI endpoints in a slim Docker image with cached dependency layers and a .dockerignore that keeps secrets out | FastAPI, Docker |
 
 **Also built (no-code / low-code):** customer-support agent in Botpress · voice agent in ElevenLabs · business automations in n8n and Zapier
 
