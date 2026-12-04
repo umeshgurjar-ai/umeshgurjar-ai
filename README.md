@@ -2,7 +2,7 @@
 
 ### AI Specialist · AI Engineer · Generative AI Engineer
 
-I build LLM apps that answer real questions in **Hindi and English**: RAG chatbots, voice agents, simple AI agents and APIs. I also help teams use AI tools in everyday work. Freelance AI & content work since April 2025; now building with Python, Gemini, ChromaDB and FastAPI.
+I build LLM apps that answer real questions in **Hindi and English**: RAG chatbots, voice agents, simple AI agents and APIs. I also teach AI and help teams use AI tools in everyday work. Freelance AI, SEO & content work since April 2025; now building with Python, Gemini, ChromaDB and FastAPI.
 
 - 💼 Open to full-time **AI Specialist / AI Engineer / GenAI Engineer** roles (remote or on-site)
 - 📍 Sonbhadra, Uttar Pradesh, India
@@ -22,16 +22,25 @@ I build LLM apps that answer real questions in **Hindi and English**: RAG chatbo
 
 ## 💼 Experience
 
-- **AI & Content Specialist (Freelance)** · UP Bricks, MyShopifyExpert · *Apr 2025 – Present*
-  Built a customer support voice agent for the UP Bricks website; used ChatGPT and Claude to create and review website content and SEO copy for client businesses.
-- **SEO Intern** · Sherlock Live.com · *Mar 2026 – Aug 2026*
-- **SEO Intern** · Baagul.in · *Oct 2025 – Feb 2026*
+**AI, SEO & Content Specialist (Freelance)** · UP Bricks, MyShopifyExpert · *Apr 2025 – Present*
+- **SEO:** keyword research, on-page SEO and SEO-optimised content for client websites
+- **AI content:** used Claude and ChatGPT to write, review and improve website content, product descriptions and SEO copy
+- **Video editing:** edited videos for client content and created an AI product film with Google Veo
+- **AI agent:** built a customer support voice agent for the UP Bricks website on ElevenLabs
+
+**AI Trainer (Online)** · Nest Soft
+- Taught AI online to learners, from basics to advanced topics
+
+**SEO Intern** · Sherlock Live.com · *Mar 2026 – Aug 2026*
+
+**SEO Intern** · Baagul.in · *Oct 2025 – Feb 2026*
 
 ## 🛠 Tech Stack
 
-- **LLM & RAG:** Gemini API · Prompt Engineering · Embeddings · ChromaDB · Sentence-Transformers · LangChain
+- **LLM & RAG:** Gemini API · Claude · ChatGPT · Prompt Engineering · Embeddings · ChromaDB · Sentence-Transformers · LangChain
 - **Backend & Tools:** Python · FastAPI · Streamlit · Docker · pytest · Git · SQL · pandas
-- **AI Agents & Automation:** ElevenLabs Agents · Botpress · n8n · Zapier · ChatGPT · Claude
+- **AI Agents & Automation:** ElevenLabs Agents · Botpress · n8n · Zapier
+- **SEO, Content & Video:** Keyword research · On-page SEO · AI content writing · Video editing · Google Veo
 
 ## 🎓 Certification & Education
 
