@@ -1,6 +1,6 @@
 # Hi, I'm Umesh Gurjar 👋
 
-### AI Specialist · Generative AI Engineer
+### AI Specialist · AI Engineer · Generative AI Engineer
 
 I build LLM apps that answer real questions in **Hindi and English**: RAG chatbots, simple AI agents and APIs. I also help teams use AI tools in everyday work. Freelance AI & content work since April 2025; now building with Python, Gemini, ChromaDB and FastAPI.
 
